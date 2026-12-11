@@ -1,39 +1,22 @@
-# Thiago Soares
+# Thiago G. Soares
 
-**Desenvolvedor .NET**
+**Desenvolvedor de Software**
 
-Durante **12 meses como estagiário de Sistemas na Transbrasa**, desenvolvi
-funcionalidades para sistemas corporativos com **C#, .NET 10 e Entity Framework**.
-Participei em integração de APIs internas, gerenciamento de sessão e bancos
-de dados relacionais.
+Aqui, desenvolvo meus projetos e evoluo meus conhecimentos constantemente.
 
-## 🛠️ Tecnologias
+### Minhas Tecnologias 
 
-![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge)
-![.NET 10](https://img.shields.io/badge/.NET%2010-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![Entity Framework](https://img.shields.io/badge/Entity%20Framework-512BD4?style=for-the-badge)
-![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge)
-![Oracle SQL Developer](https://img.shields.io/badge/Oracle%20SQL%20Developer-C74634?style=for-the-badge)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
+<p align="left">
+  <img src="https://cdn.simpleicons.org/csharp/512BD4" width="45" title="C#" />
+  <img src="https://cdn.simpleicons.org/dotnet/512BD4" width="45" title=".NET" />
+  <img src="https://cdn.simpleicons.org/microsoftsqlserver/CC2927" width="45" title="SQL Server" />
+  <img src="https://cdn.simpleicons.org/oracle/C74634" width="45" title="Oracle" />
+  <img src="https://cdn.simpleicons.org/react/61DAFB" width="45" title="React" />
+  <img src="https://cdn.simpleicons.org/bootstrap/7952B3" width="45" title="Bootstrap" />
+  <img src="https://cdn.simpleicons.org/tailwindcss/06B6D4" width="45" title="Tailwind CSS" />
+</p>
 
-## 💼 Experiência na Transbrasa
+### 📫 Como me encontrar
 
-- **Back-end:** implementei funcionalidades em C# com os padrões **Service**
-  e **Repository** para separar responsabilidades no código.
-- **Integrações e sessões:** consumi APIs internas por meio de uma biblioteca
-  corporativa em C# e implementei recursos de sessão com **claims**.
-- **Bancos de dados:** participei de uma migração de bancos de dados e trabalhei
-  com **SQL Server** e **Oracle SQL Developer**.
-- **Colaboração:** documentei funcionalidades, escrevi manuais de usuário e
-  participei de sprints semanais com a equipe.
-- **Interface web:** desenvolvi telas para sistemas corporativos usando **Bootstrap**.
-
-## 🎓 Formação
-
-**Tecnologia em Sistemas para Internet** — Fatec Baixada Santista  
-Conclusão prevista para julho de 2027.
-
-## 📫 Contato
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/thiago-soares-274bb2271/)
-[![E-mail](https://img.shields.io/badge/E--mail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:thigue.soares@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/thiago-soares-274bb2271)
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:thigue.soares@gmail.com)
